@@ -23,7 +23,7 @@ Update relevant examples and documentation with behavior changes.
 Remove obsolete code rather than leaving placeholders or shims.
 Run the repository's documented checks before submission.
 
-Use bots only on servers that you own or have permission to test.
+Use bots only on servers whose rules allow them. Run stress tests only on servers that you own or have permission to test.
 Remove credentials, API tokens, account data, and proxy keys from evidence.
 Respect license notices and submit only material that you have the right to contribute.
 

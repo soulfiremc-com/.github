@@ -11,7 +11,7 @@ Remove tokens, passwords, account data, proxy credentials, and bypass keys befor
 | Repository | Report or contribute |
 | --- | --- |
 | [SoulFire](https://github.com/soulfiremc-com/SoulFire) | Server, CLI, bot behavior, protocol, and TypeScript or Python SDKs |
-| [SoulFireClient](https://github.com/soulfiremc-com/SoulFireClient) | Electron desktop client, browser UI, and client integration |
+| [SoulFireClient](https://github.com/soulfiremc-com/SoulFireClient) | The SoulFire app for desktop, web, and mobile, and its connection to the server |
 | [soulfiremc.com](https://github.com/soulfiremc-com/soulfiremc.com) | Website, documentation, examples, and public guides |
 | [SoulFirePluginExample](https://github.com/soulfiremc-com/SoulFirePluginExample) | Example plugin, mixins, and plugin development setup |
 | [SoulFireChromecast](https://github.com/soulfiremc-com/SoulFireChromecast) | Chromecast receiver and metrics display |
